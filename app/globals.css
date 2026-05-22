@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #3B82F6;
+  --secondary: #14B8A6;
+  --background: #F8FAFC;
+  --text: #111827;
+  --glass: rgba(255,255,255,0.6);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  background: linear-gradient(
+    to bottom right,
+    #f8fafc,
+    #eff6ff,
+    #ecfeff
+  );
+
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+.glass,
+.glass-card {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.25);
+  box-shadow: 0 8px 32px rgba(31,38,135,0.1);
+}
+
+.gradient-text {
+  background: linear-gradient(
+    to right,
+    #2563eb,
+    #14b8a6
+  );
+
+  background-clip: text;
+  color: transparent;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-bg {
+  background:
+    radial-gradient(circle at top left, #bfdbfe, transparent 30%),
+    radial-gradient(circle at bottom right, #99f6e4, transparent 30%);
+}
